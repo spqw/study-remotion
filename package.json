@@ -1,0 +1,25 @@
+{
+  "name": "study-remotion",
+  "version": "1.0.0",
+  "description": "Exploring Remotion - React for creating videos programmatically",
+  "scripts": {
+    "start": "remotion preview src/index.tsx",
+    "build": "remotion render src/index.tsx MyComposition out/video.mp4",
+    "benchmark": "remotion benchmark src/index.tsx MyComposition"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "^4.0.100"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "remotion",
+    "video",
+    "react",
+    "mp4"
+  ]
+}
