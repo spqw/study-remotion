@@ -8,6 +8,8 @@
     "benchmark": "remotion benchmark src/index.tsx MyComposition"
   },
   "dependencies": {
+    "@remotion/bundler": "^4.0.427",
+    "@remotion/cli": "^4.0.427",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "remotion": "^4.0.100"
